@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Académico ENOS — Fenómeno de El Niño en Ecuador</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0b2e6f;--azul2:#1b4fa8;--oscuro:#071f4d;--oro:#f2b700;--fondo:#f3f6fb;--borde:#dbe3f0;--sombra:0 8px 28px rgba(11,46,111,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,"Segoe UI",Arial,sans-serif;background:var(--fondo);color:#172033;line-height:1.6}
+.wrap{max-width:1140px;margin:auto;padding:0 18px}
+.flex{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.top{background:var(--oscuro);color:#dbe7ff;font-size:.78rem;padding:6px 0}
+header{background:#fff;border-bottom:5px solid var(--oro);box-shadow:var(--sombra);position:sticky;top:0;z-index:30;padding:10px 0}
+.brand{display:flex;gap:12px;align-items:center;color:var(--azul);font-weight:800}
+.brand img{height:56px;max-width:120px;object-fit:contain}
+.brand small{display:block;font-weight:400}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--azul);text-decoration:none;font-weight:600;font-size:.84rem;padding:6px 11px;border-radius:99px}
+nav a:hover{background:var(--azul);color:#fff}
+.hero{color:#fff;padding:80px 0 100px;background:linear-gradient(105deg,rgba(7,31,77,.95),rgba(27,79,168,.6)),url("https://media.elcomercio.com/wp-content/uploads/2026/11/Vias-Ecuador-feriado-1024x683.jpg") center/cover,var(--azul)}
+.hero h1{max-width:760px;margin:0 0 12px;font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.2;border-left:6px solid var(--oro);padding-left:16px}
+.hero p{max-width:720px}
+.btn,button{display:inline-block;font:600 .9rem Montserrat,Arial,sans-serif;padding:10px 18px;border-radius:99px;border:1px solid var(--azul);background:#fff;color:var(--azul);cursor:pointer;text-decoration:none}
+.oro{background:var(--oro);border-color:var(--oro);color:var(--oscuro)}
+button.on{background:var(--azul);color:#fff}button:disabled{opacity:.4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.kpis{margin-top:-45px;margin-bottom:24px}
+.kpi,section{background:#fff;border-radius:18px;box-shadow:var(--sombra)}
+.kpi{padding:16px;border-bottom:5px solid var(--oro);font-size:.84rem;transition:transform .2s}
+.kpi:hover{transform:translateY(-4px)}
+.kpi b{display:block;font-size:1.3rem;color:var(--azul)}
+section{padding:28px 22px;margin-bottom:24px;scroll-margin-top:120px}
+h2{color:var(--azul);margin:0 0 18px;font-size:1.3rem}
+h2::after{content:"";display:block;width:64px;height:4px;background:var(--oro);margin-top:8px}
+h3{color:var(--azul2);margin:0 0 8px;font-size:1rem}
+.box,details{background:#f6f8fd;border-radius:12px;padding:16px;border-top:4px solid var(--azul2)}
+details{margin-bottom:10px}summary{font-weight:600;cursor:pointer;color:var(--azul)}
+.scroll{overflow-x:auto}table{width:100%;min-width:600px;border-collapse:collapse;font-size:.87rem}
+th,td{border:1px solid var(--borde);padding:10px;text-align:left;vertical-align:top}th{background:var(--azul);color:#fff}
+figure{margin:0;border-radius:12px;overflow:hidden;background:var(--azul);color:#fff;font-size:.83rem;cursor:zoom-in}
+figure img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}figcaption{padding:10px}
+.bar{height:12px;background:var(--borde);border-radius:99px;overflow:hidden;margin-bottom:10px}
+.bar i{display:block;height:100%;background:var(--azul2);transition:width .3s}
+.opt{display:block;border:1px solid var(--borde);border-radius:10px;padding:11px;margin-bottom:8px;cursor:pointer}
+textarea{width:100%;min-height:110px;padding:12px;font:inherit}
+dialog{max-width:900px;width:92%;border:0;border-radius:14px;padding:12px}dialog img{width:100%;max-height:70vh;object-fit:contain}
+footer{background:var(--oscuro);color:#dbe7ff;border-top:5px solid var(--oro);padding:24px 0;font-size:.86rem}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap flex"><span>Proyecto académico — Información climática y gestión del riesgo</span><span>Encuesta anónima: no se solicitan cédulas ni fotografías personales</span></div></div>
+<header><div class="wrap flex">
+<div class="brand"><img src="https://utb.edu.ec/sites/default/files/logo_serpiente.png" alt="UTB" onerror="this.replaceWith('UTB')"><div>Observatorio Estudiantil ENOS — Ecuador<small>Monitoreo, memoria histórica y prevención ante El Niño</small></div></div>
+<nav><a href="#mecanismo">Mecanismo</a><a href="#historico">Histórico</a><a href="#regiones">Regiones</a><a href="#galeria">Galería</a><a href="#estadisticas">Gráficos</a><a href="#prevencion">Prevención</a><a href="#encuesta">Encuesta</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<h1>Fenómeno de El Niño en Ecuador: evidencia, impactos y respuesta comunitaria</h1>
+<p>Síntesis estructurada sobre la fase cálida de El Niño-Oscilación del Sur (ENOS), su impacto en cuencas costeras, red vial y agricultura, acompañada de una encuesta paso a paso con exportación CSV.</p>
+<a class="btn oro" href="#encuesta">Responder encuesta (11 preguntas)</a> <a class="btn" href="#galeria">Explorar galería fotográfica</a>
+</div></div>
+<main class="wrap">
+<div class="grid kpis">
+<div class="kpi"><b>1982–83 / 1997–98</b>Episodios de mayor impacto histórico documentado en Ecuador</div>
+<div class="kpi"><b>4 ejes</b>Vialidad, drenaje urbano, sector agrícola y salud vectorial</div>
+<div class="kpi"><b>6 escenas</b>Registro fotográfico con visor ampliable</div>
+<div class="kpi"><b>11 ítems</b>Encuesta anónima con guardado local y exportación CSV</div>
+</div>
+<section id="mecanismo"><h2>1. ¿Cómo se forma El Niño y por qué golpea al litoral ecuatoriano?</h2><div class="grid">
+<div class="box"><h3>Debilitamiento de vientos alisios</h3>En condiciones normales, los alisios empujan el agua cálida hacia el Pacífico occidental. Durante El Niño, esos vientos se debilitan o revierten y la masa cálida avanza hacia Sudamérica.</div>
+<div class="box"><h3>Calentamiento superficial</h3>El aumento de temperatura en el Pacífico ecuatorial oriental alimenta una mayor evaporación y desplaza hacia el sur la Zona de Convergencia Intertropical (ZCIT), generando nubes de gran desarrollo vertical.</div>
+<div class="box"><h3>Respuesta hidrológica rápida</h3>Las cuencas bajas de Guayas, Los Ríos, Manabí y Esmeraldas reciben caudales extremos en cortos periodos; si coincide con marea alta o drenajes obstruidos, las inundaciones se prolongan.</div>
+</div></section>
+<section id="historico"><h2>2. Comparativa histórica de episodios relevantes</h2><div class="scroll"><table>
+<tr><th>Periodo</th><th>Severidad relativa</th><th>Manifestaciones principales</th><th>Sectores con mayores pérdidas</th></tr>
+<tr><td><b>1982–1983</b></td><td>Muy fuerte</td><td>Lluvias prolongadas sobre la Costa, desbordamiento generalizado de ríos y colapso de tramos de la red vial estatal.</td><td>Carreteras, puentes, cultivos de arroz y banano, sector camaronero.</td></tr>
+<tr><td><b>1997–1998</b></td><td>Muy fuerte</td><td>Inundaciones severas en planicies costeras, erosión en playas, deslizamientos en cordillera e incremento de enfermedades vectoriales.</td><td>Vivienda, infraestructura hidráulica, logística comercial y salud pública.</td></tr>
+<tr><td><b>2015–2016</b></td><td>Moderado a fuerte (anomalía focalizada)</td><td>Distribución desigual de lluvias, picos de calor y eventos puntuales de crecidas urbanas.</td><td>Drenaje urbano, abastecimiento de agua y cultivos de ciclo corto.</td></tr>
+<tr><td><b>2023–2024</b></td><td>Vigilancia activa / episodios locales intensos</td><td>Lluvias intensas intermitentes en varias provincias, saturación de suelos y afectaciones viales puntuales.</td><td>Mantenimiento vial, prevención municipal y control de dengue.</td></tr>
+</table></div></section>
+<section id="regiones"><h2>3. Impactos por región natural</h2>
+<details name="r" open><summary>Costa y Cuenca Baja (Guayas, Los Ríos, Manabí, Esmeraldas, El Oro)</summary>Es la región más expuesta a precipitaciones intensas y mareas de sicigia. Los principales problemas son el desbordamiento de ríos, inundaciones en barrios bajos, pérdidas de arroz, banano y cacao, además del repunte de enfermedades transmitidas por vectores.</details>
+<details name="r"><summary>Sierra / Región Interandina</summary>Las lluvias intensas saturan taludes y generan deslizamientos, caída de material en carreteras de montaña y afectación al abastecimiento interprovincial. También pueden registrarse tormentas eléctricas y variación térmica brusca.</details>
+<details name="r"><summary>Amazonía</summary>Presenta crecidas rápidas de ríos, erosión de riberas e interrupción de vías fluviales y puentes secundarios, afectando la conectividad de comunidades rurales y el transporte de productos locales.</details>
+</section>
+<section id="galeria"><h2>4. Galería fotográfica de referencia (clic para ampliar)</h2><div class="grid" id="gal"></div></section>
+<section id="estadisticas"><h2>5. Gráficos comparativos y estado en vivo de la encuesta</h2><div class="grid">
+<div class="box"><h3>Índice relativo de presión por sector (referencia académica)</h3>
+Drenaje / inundación: 82<div class="bar"><i style="width:82%"></i></div>Red vial y puentes: 70<div class="bar"><i style="width:70%"></i></div>Agricultura / abasto: 64<div class="bar"><i style="width:64%"></i></div>Salud (dengue / IRA): 51<div class="bar"><i style="width:51%"></i></div><small>Escala ilustrativa 0–100 para análisis visual en clase</small></div>
+<div class="box"><h3>Avance de la encuesta actual</h3><div id="live"></div></div>
+</div></section>
+<section id="prevencion"><h2>6. Guías rápidas de prevención y respuesta</h2>
+<details open><summary>Antes de la temporada lluviosa</summary>Limpieza preventiva de canaletas, sumideros y alcantarillas; identificación de rutas de evacuación en zonas inundables; preparación de mochila con agua, linterna, radio a pilas y documentos protegidos en funda hermética.</details>
+<details><summary>Durante lluvias extremas o crecidas</summary>Evitar cruzar puentes o vías cubiertas por agua en movimiento; desconectar equipos eléctricos si el agua ingresa al domicilio; seguir boletines oficiales de monitoreo hidrometeorológico y gestión de riesgos.</details>
+<details><summary>Después de una inundación (salud y saneamiento)</summary>Eliminar criaderos de mosquitos (llantas, baldes, tapas con agua acumulada), hervir o clorar el agua para consumo y desinfectar superficies que hayan estado en contacto con lodo o aguas estancadas.</details>
+</section>
+<section id="encuesta"><h2>7. Encuesta participativa pregunta por pregunta</h2>
+<div id="count"></div><div class="bar"><i id="fill"></i></div><div class="box" id="stage"></div>
+<p class="flex"><button id="prev">Anterior</button><span><button id="clear">Limpiar pregunta</button> <button id="csv" class="oro">Exportar CSV</button> <button id="next" class="on">Siguiente</button></span></p>
+<div id="result"></div></section>
+</main>
+<dialog id="lb"><img id="lbi" alt=""><p id="lbc"></p><form method="dialog"><button>Cerrar</button></form></dialog>
+<footer><div class="wrap grid"><div><b>Portal Académico ENOS — Ecuador</b><p>Proyecto estudiantil para exposición de aula.</p></div><div><b>Fuentes técnicas de consulta recomendada</b><p>INAMHI (monitoreo climático), Secretaría Nacional de Gestión de Riesgos (reportes situacionales), CEPAL (evaluaciones históricas) y OPS/OMS (prevención de dengue).</p></div></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const A="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9Gc",V="https://media.elcomercio.com/wp-content/uploads/2026/11/Vias-Ecuador-feriado-1024x683.jpg",G="https://www.agricultura.gob.ec/wp-content/uploads/2017/03/Captura-de-pantalla-2017-03-30-a-las-8.41.30-a.m..png";
+[[A+"QVGcANSx8AVPBNeI9paxRoTHuecLZbgJ1-LfgKYD56Qq2dpP4n0V9o2iiKkj-zNtB2zDqvOvdYbkHbsvA","Inundaciones urbanas en Manabí tras lluvias intensas"],
+[V,"Deslizamientos de tierra y rehabilitación vial"],[G,"Campos agrícolas inundados en la provincia de Los Ríos"],
+[A+"TOdc8sUa1UoWce8hSP1uU9ZXVSL-1GKsZ_ZN3EDHpgPVFz2s0vD3vOQFUvz3K9cjD6pdL6pudImlf4_Lc","Crecida de caudal junto a infraestructura puente en Esmeraldas"],
+[V,"Interrupción temporal de corredores logísticos"],[G,"Saturación de suelos y drenaje en zonas productivas"]].forEach(([s,c])=>{
+const f=document.createElement("figure");f.innerHTML=`<img src="${s}" alt="${c}"><figcaption>${c}</figcaption>`;
+f.onclick=()=>{$("lbi").src=s;$("lbc").textContent=c;$("lb").showModal()};$("gal").append(f)});
+
+const S1="Sección 1: Datos generales",S2="Sección 2: Percepción y conocimiento",S3="Sección 3: Impacto en la vida diaria",S4="Sección 4: Preparación y respuesta";
+const Q=[
+[S1,"radio","¿En qué rango de edad te encuentras?",["18 a 25 años","26 a 40 años","41 a 55 años","Más de 55 años"]],
+[S1,"radio","¿En qué zona vives actualmente?",["Zona urbana (ciudad)","Zona rural (parroquia o recinto)"]],
+[S2,"radio","¿Sientes que el clima en nuestra zona ha cambiado en los últimos años (más calor, lluvias más fuertes o fuera de época)?",["Sí, ha cambiado mucho","Sí, ha cambiado un poco","No, sigue igual","No estoy seguro/a"]],
+[S2,"radio","¿Qué tanto conoces sobre el fenómeno del Niño y sus causas?",["Lo conozco bien","Tengo una idea general","Solo lo he escuchado nombrar","No sé nada al respecto"]],
+[S3,"checkbox","¿De qué manera te han afectado personalmente o a tu familia las lluvias fuertes o el calor extremo recientes? (Puedes marcar varias opciones)",["Inundaciones en mi casa o sector","Daños en carreteras, puentes o transporte","Pérdida de cultivos o afectación en el trabajo/negocio","Problemas de salud (dengue, gripes, golpes de calor, etc.)","Subida de precios en alimentos básicos","Cortes de luz o agua potable","Ninguna de las anteriores"]],
+[S3,"radio","En una escala del 1 al 5, ¿qué tan preocupado/a estás por cómo afectará el cambio climático en los próximos años? (1 = Nada preocupado/a, 5 = Muy preocupado/a)",["1","2","3","4","5"]],
+[S3,"radio","¿Consideras que las lluvias intensas o sequías han afectado la economía de tu hogar?",["Sí, bastante","Sí, un poco","No me han afectado económicamente"]],
+[S4,"radio","¿Qué tan preparada consideras que está tu comunidad (o barrio) para enfrentar el fenómeno del Niño?",["Muy preparada","Algo preparada","Poco preparada","Nada preparada"]],
+[S4,"checkbox","¿Realizas alguna acción en casa para cuidar el ambiente o prepararte ante las lluvias/calor? (Puedes marcar varias opciones)",["Ahorro agua y energía eléctrica","Evito botar basura en las calles para no tapar alcantarillas","Reciclo o reutilizo materiales","Tengo un plan o insumos básicos de emergencia en casa","Ninguna en particular"]],
+[S4,"radio","¿Qué acción crees que es la más urgente que deberían tomar las autoridades locales? (Elige solo una)",["Mejorar el drenaje y limpieza de alcantarillas/ríos","Dar más información y alertas tempranas a la población","Apoyar a agricultores y comerciantes afectados","Arreglar vías y puentes vulnerables","Hacer campañas de educación ambiental"]],
+["Pregunta abierta (opcional)","text","Si pudieras dar una recomendación para que nuestra comunidad esté mejor preparada ante el próximo cambio climático fuerte, ¿cuál sería?"]];
+const KEY="elnino_portal_encuesta_v3";let a={},i=0;
+try{a=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const val=n=>[].concat(a[n]??[]).join(" | ");
+const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function meta(){
+const d=Q.filter((q,k)=>val(k+1).trim()).length;
+$("count").textContent=`Pregunta ${i+1} de ${Q.length} · ${d} respondidas`;
+$("fill").style.width=(i+1)/Q.length*100+"%";
+$("live").innerHTML=`<b>${Math.round(d/Q.length*100)}%</b><div class="bar"><i style="width:${d/Q.length*100}%"></i></div>Respondidas: ${d} de ${Q.length}<br>Zona: ${val(2)||"Sin responder"}<br>Preocupación (1–5): ${val(6)||"Sin responder"}`;
+$("prev").disabled=!i;$("next").textContent=i==Q.length-1?"Finalizar y resumir":"Siguiente";
+try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}}
+function draw(){
+const [sec,type,text,opts]=Q[i],n=i+1;
+$("stage").innerHTML=`<small>${sec}</small><h3>${n}. ${text}</h3>`+(opts?opts.map(o=>`<label class="opt"><input type="${type}" name="q" value="${o}" ${[].concat(a[n]??[]).map(String).includes(o)?"checked":""}> ${o}</label>`).join(""):`<textarea placeholder="Escribe tu recomendación aquí...">${esc(a[n]||"")}</textarea>`);
+meta()}
+$("stage").oninput=e=>{const n=i+1;a[n]=Q[i][1]=="checkbox"?[...$("stage").querySelectorAll(":checked")].map(x=>x.value):e.target.value;meta()};
+$("prev").onclick=()=>{i--;draw()};
+$("clear").onclick=()=>{delete a[i+1];draw()};
+$("next").onclick=()=>{if(i<Q.length-1){i++;draw();return}
+$("result").innerHTML="<h3>Resumen registrado localmente</h3>"+Q.map((q,k)=>`${k+1}. ${esc(val(k+1))||"Sin responder"}`).join("<br>")};
+$("csv").onclick=()=>{
+const c=t=>`"${t.replace(/"/g,'""')}"`;
+const csv="\ufeffPregunta,Respuesta\n"+Q.map((q,k)=>c(`${k+1}. ${q[2]}`)+","+c(val(k+1))).join("\n");
+const l=document.createElement("a");l.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));l.download="encuesta_el_nino_ecuador.csv";l.click()};
+draw();
+</script>
+</body>
+</html>
