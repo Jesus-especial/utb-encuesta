@@ -1,0 +1,68 @@
+<!-- ESTILO UTB: pega TODO este bloque justo antes de </body> -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f3f6fb;
+    --surface-alt: #f6f8fd;
+    --ink: #172033;
+    --brand: #0b2e6f;
+    --brand-2: #1b4fa8;
+    --accent: #f2b700;
+    --border: #dbe3f0;
+    --shadow: 0 8px 28px rgba(11, 46, 111, .09);
+    --radius: 18px;
+  }
+  body { font-family: "Montserrat", "Segoe UI", Arial, sans-serif; }
+  section[id] { scroll-margin-top: 110px; }
+
+  /* Encabezado: barra azul, cabecera blanca y línea dorada */
+  .topbar, footer { background: #071f4d; }
+  header.main-header {
+    background: #fff; color: var(--brand);
+    box-shadow: var(--shadow);
+  }
+  .logo-box { width: 64px; height: 56px; border: 0; background: none; color: var(--brand); }
+  .logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  nav.main-nav a {
+    color: var(--brand); background: none; font-weight: 600;
+    border-radius: 999px;
+  }
+  nav.main-nav a:hover { background: var(--brand); color: #fff; }
+
+  /* Banner principal */
+  .hero {
+    min-height: 440px;
+    background: linear-gradient(105deg, rgba(7,31,77,.95), rgba(27,79,168,.55)),
+      url("https://media.elcomercio.com/wp-content/uploads/2026/11/Vias-Ecuador-feriado-1024x683.jpg") center/cover, var(--brand);
+  }
+  .hero-inner { padding-bottom: 70px; }
+  .hero-glass { background: none; border: 0; border-left: 6px solid var(--accent); border-radius: 0; backdrop-filter: none; }
+  .btn-link, button.btn, .tab-btn { border-radius: 999px; }
+  .btn-link, button.btn-accent { color: #071f4d; }
+  .btn-link.secondary { color: #fff; }
+
+  /* Tarjetas y secciones */
+  .kpi-card { border: 0; border-bottom: 5px solid var(--accent); transition: transform .2s; }
+  .kpi-card:hover { transform: translateY(-4px); }
+  section.panel { border: 0; padding: 30px; }
+  section.panel h2 { border: 0; padding: 0 0 10px; font-weight: 800; }
+  section.panel h2::after {
+    content: ""; display: block; width: 64px; height: 4px;
+    margin-top: 8px; background: var(--accent);
+  }
+  .info-box { border: 0; border-top: 4px solid var(--brand-2); }
+  table.data-table th { background: var(--brand); color: #fff; }
+  .section-tag { background: #fff3cc; color: var(--brand); }
+  footer { border-top: 5px solid var(--accent); }
+  footer a { color: var(--accent); }
+
+  /* Gráficos con los mismos colores */
+  svg [fill="#0b3c4d"], svg [fill="#14637a"], svg [fill="#2b7a78"] { fill: var(--brand-2); }
+  svg [fill="#c76224"] { fill: #b88900; }
+  svg [stroke="#0b3c4d"] { stroke: var(--brand-2); }
+</style>
+<script>
+  // Coloca el logo de la UTB; si no carga, muestra "UTB"
+  document.querySelector(".logo-box").innerHTML =
+    '<img src="https://utb.edu.ec/sites/default/files/logo_serpiente.png" alt="UTB" onerror="this.replaceWith(\'UTB\')">';
+</script>
